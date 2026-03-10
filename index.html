@@ -208,7 +208,7 @@
               </p>
 
               <!-- Email capture CTA row -->
-              <form class="flex flex-col sm:flex-row gap-3 max-w-md mb-4" action="#signup" aria-label="Quick signup form">
+              <form class="flex flex-col sm:flex-row gap-3 max-w-md mb-4" aria-label="Quick signup form" onsubmit="event.preventDefault();document.getElementById('signup').scrollIntoView({behavior:'smooth'})">
                 <label for="heroEmail" class="sr-only">Work email address</label>
                 <input
                   id="heroEmail"
@@ -741,7 +741,7 @@
               <button type="submit" class="btn-primary w-full text-base py-3.5" data-cta="form-submit">
                 Start my free trial →
               </button>
-              <p id="formMessage" role="alert" aria-live="polite"></p>
+              <p id="formMessage" role="status" aria-live="polite"></p>
               <p class="text-center text-xs text-slate-400 mt-4">
                 We protect your data. No spam. Unsubscribe or cancel anytime. <a href="#" class="underline hover:text-slate-600">Privacy policy</a>.
               </p>

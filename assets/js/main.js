@@ -40,9 +40,11 @@
   }
 
   /* ─── Smooth scroll for hash links ─────────────────────────────── */
-  document.querySelectorAll('a[href^="#"]').forEach((a) => {
+  document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach((a) => {
     a.addEventListener("click", function (e) {
-      const target = document.querySelector(this.getAttribute("href"));
+      const href = this.getAttribute("href");
+      let target;
+      try { target = document.querySelector(href); } catch (_) { return; }
       if (!target) return;
       e.preventDefault();
       const offset = (navbar ? navbar.offsetHeight : 0) + 8;
@@ -60,6 +62,7 @@
     billingToggle.addEventListener("click", () => {
       billingToggle.classList.toggle("on");
       const isAnnual = billingToggle.classList.contains("on");
+      billingToggle.setAttribute("aria-pressed", String(isAnnual));
       monthlyEls.forEach((el) => el.classList.toggle("hidden", isAnnual));
       annualEls.forEach((el)  => el.classList.toggle("hidden", !isAnnual));
       if (savingBadge) savingBadge.classList.toggle("hidden", !isAnnual);
@@ -189,7 +192,9 @@
   if (heroSection && stickyMobileCta) {
     const heroObs = new IntersectionObserver(
       ([entry]) => {
-        stickyMobileCta.classList.toggle("visible", !entry.isIntersecting);
+        const show = !entry.isIntersecting;
+        stickyMobileCta.classList.toggle("visible", show);
+        stickyMobileCta.setAttribute("aria-hidden", String(!show));
       },
       { threshold: 0.15 }
     );

@@ -4,10 +4,11 @@
  * Purpose: Demonstrates event tracking architecture for a SaaS landing page.
  *
  * Tracked events (documented here and in README):
- *  CTA       | click        | hero-primary, hero-secondary, nav-cta, final-cta, pricing-plan
+ *  CTA       | click        | hero-primary, nav-cta, final-cta-primary, final-cta-demo, etc.
+ *  UI        | dismiss-announcement
  *  Form      | submit       | trial-signup (value: 1)
  *  Form      | error        | comma-separated invalid field names
- *  Pricing   | plan-click   | starter, growth, enterprise
+ *  Pricing   | plan-click   | pricing-starter, pricing-growth, pricing-enterprise
  *  Pricing   | billing-toggle | monthly, annual
  *  FAQ       | open         | question text
  *
