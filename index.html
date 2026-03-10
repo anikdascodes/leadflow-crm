@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- ─── Primary SEO ──────────────────────────────────────────── -->
+    <title>LeadFlow CRM — Close More Deals Without the Chaos</title>
+    <meta
+      name="description"
+      content="LeadFlow CRM gives sales teams a clear pipeline, AI lead scoring, and automated follow-ups. Start your free 14-day trial — no credit card required."
+    />
+    <link rel="canonical" href="https://www.leadflowcrm.com/" />
+
+    <!-- ─── Open Graph ───────────────────────────────────────────── -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:title"       content="LeadFlow CRM — Close More Deals Without the Chaos" />
+    <meta property="og:description" content="AI-powered pipeline management, automated follow-ups, and real-time deal scoring. Start free today." />
+    <meta property="og:url"         content="https://www.leadflowcrm.com/" />
+    <meta property="og:image"       content="https://www.leadflowcrm.com/assets/images/product-screenshot.svg" />
+    <meta name="twitter:card"        content="summary_large_image" />
+    <meta name="twitter:title"       content="LeadFlow CRM — Close More Deals Without the Chaos" />
+    <meta name="twitter:description" content="Start your 14-day free trial. No credit card required." />
+
+    <!-- ─── Tailwind CDN ────────────────────────────────────────── -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ["Inter", "system-ui", "-apple-system", "sans-serif"] },
+            colors: {
+              brand: { 50:"#eef2ff", 100:"#e0e7ff", 400:"#818cf8", 500:"#6366f1", 600:"#4f46e5", 700:"#4338ca" }
+            }
+          }
+        }
+      };
+    </script>
+
+    <!-- ─── Custom styles ───────────────────────────────────────── -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <!-- ─── Schema: SoftwareApplication ─────────────────────────── -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "LeadFlow CRM",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, iOS, Android",
+      "description": "LeadFlow CRM gives sales teams a clear pipeline, AI lead scoring, and automated follow-up sequences to close more deals without the manual busywork.",
+      "url": "https://www.leadflowcrm.com/",
+      "screenshot": "https://www.leadflowcrm.com/assets/images/product-screenshot.svg",
+      "featureList": ["AI Lead Scoring","Visual Sales Pipeline","Automated Email Sequences","Revenue Forecasting","Team Collaboration","One-click Reporting"],
+      "offers": [
+        { "@type": "Offer", "name": "Starter",    "price": "49",  "priceCurrency": "USD", "billingPeriod": "P1M" },
+        { "@type": "Offer", "name": "Growth",     "price": "99",  "priceCurrency": "USD", "billingPeriod": "P1M" },
+        { "@type": "Offer", "name": "Enterprise", "price": "0",   "priceCurrency": "USD", "description": "Custom pricing" }
+      ],
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "bestRating": "5", "ratingCount": "312" }
+    }
+    </script>
+
+    <!-- ─── Schema: FAQPage ──────────────────────────────────────── -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long is the free trial and what does it include?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Your free trial is 14 days and includes full access to all Growth plan features — AI scoring, sequences, pipeline management, and reporting. No restrictions." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a credit card to start?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. You can start your free trial with just a work email. We only ask for payment details if you decide to continue after the trial." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I import data from my existing CRM?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. LeadFlow supports one-click migration from Salesforce, HubSpot, and Pipedrive. You can also import contacts and deals via CSV." }
+        },
+        {
+          "@type": "Question",
+          "name": "How does AI lead scoring work?",
+          "acceptedAnswer": { "@type": "Answer", "text": "LeadFlow's AI model analyzes behavioral signals including email opens, reply sentiment, website visits, and deal activity to score each lead on a 0–100 scale." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is LeadFlow GDPR and SOC 2 compliant?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. LeadFlow is SOC 2 Type II certified and fully GDPR compliant. All data is encrypted at rest and in transit using AES-256." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I cancel anytime?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. There are no long-term commitments. Cancel your subscription at any time from your account settings." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer onboarding support?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Every new account gets a 30-minute onboarding call with a product specialist. Growth and Enterprise plans also include ongoing strategic check-ins." }
+        }
+      ]
+    }
+    </script>
+  </head>
+
+  <body class="font-sans text-slate-800 antialiased">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- 1. ANNOUNCEMENT BAR                                        -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <div id="announcementBar" class="relative bg-gradient-to-r from-indigo-600 to-violet-600 text-white text-sm py-2 px-4 text-center">
+      <span>
+        <span class="hidden sm:inline">&#10024; Launch offer: </span>Get <strong>30% off any annual plan</strong> — expires March 31, 2026
+        <a href="#pricing" class="underline font-semibold ml-1 hover:no-underline" data-cta="announcement-claim">Claim discount →</a>
+      </span>
+      <button
+        id="dismissAnnouncement"
+        class="absolute right-3 top-1/2 -translate-y-1/2 text-white/70 hover:text-white text-xl leading-none p-1"
+        aria-label="Close announcement"
+      >×</button>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- 2. STICKY NAVBAR                                           -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <nav id="navbar" class="sticky top-0 z-50 bg-white border-b border-slate-100" aria-label="Primary navigation">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 gap-4">
+          <!-- Logo -->
+          <a href="#hero" class="flex items-center gap-2 shrink-0">
+            <span class="w-8 h-8 rounded-lg bg-brand-500 flex items-center justify-center text-white font-extrabold text-sm">L</span>
+            <span class="font-bold text-slate-900 text-lg tracking-tight">LeadFlow</span>
+          </a>
+
+          <!-- Desktop nav links -->
+          <div class="hidden md:flex items-center gap-7">
+            <a href="#features"     class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">Features</a>
+            <a href="#how-it-works" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">How it works</a>
+            <a href="#pricing"      class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">Pricing</a>
+            <a href="#faq"          class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">FAQ</a>
+          </div>
+
+          <!-- Desktop CTAs -->
+          <div class="hidden md:flex items-center gap-3">
+            <a href="#signup" class="text-sm font-semibold text-slate-600 hover:text-brand-600 transition-colors">Log in</a>
+            <a href="#signup" class="btn-primary text-sm py-2 px-4" data-cta="nav-cta">Start free trial</a>
+          </div>
+
+          <!-- Mobile hamburger -->
+          <button
+            id="mobileMenuBtn"
+            class="md:hidden p-2 rounded-md text-slate-500 hover:text-slate-900 hover:bg-slate-100 transition-colors"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+            aria-label="Toggle navigation menu"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 pb-4">
+        <nav aria-label="Mobile navigation">
+          <a href="#features"     class="block py-2.5 text-sm font-medium text-slate-700 hover:text-brand-600">Features</a>
+          <a href="#how-it-works" class="block py-2.5 text-sm font-medium text-slate-700 hover:text-brand-600">How it works</a>
+          <a href="#pricing"      class="block py-2.5 text-sm font-medium text-slate-700 hover:text-brand-600">Pricing</a>
+          <a href="#faq"          class="block py-2.5 text-sm font-medium text-slate-700 hover:text-brand-600">FAQ</a>
+          <div class="mt-3 flex gap-3">
+            <a href="#signup" class="btn-secondary text-sm py-2 flex-1 text-center">Log in</a>
+            <a href="#signup" class="btn-primary text-sm py-2 flex-1 text-center" data-cta="mobile-nav-cta">Start free trial</a>
+          </div>
+        </nav>
+      </div>
+    </nav>
+
+    <main id="main-content">
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- 3. HERO                                                    -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section id="hero" class="hero-bg overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 lg:pt-28 lg:pb-20">
+          <div class="grid lg:grid-cols-2 gap-14 items-center">
+
+            <!-- Left: copy + CTA -->
+            <div class="reveal">
+              <span class="inline-flex items-center gap-1.5 bg-white border border-indigo-100 text-brand-600 text-xs font-semibold px-3 py-1.5 rounded-full shadow-sm mb-5">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+                Now with AI lead scoring
+              </span>
+
+              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight tracking-tight mb-5">
+                Close more deals.<br />
+                <span class="bg-gradient-to-r from-brand-500 to-violet-600 bg-clip-text text-transparent">Lose less pipeline.</span>
+              </h1>
+
+              <p class="text-lg text-slate-600 leading-relaxed mb-8 max-w-lg">
+                LeadFlow gives your team a real-time pipeline, automated follow-up sequences,
+                and AI-powered deal scoring — so you spend time closing, not chasing.
+              </p>
+
+              <!-- Email capture CTA row -->
+              <form class="flex flex-col sm:flex-row gap-3 max-w-md mb-4" action="#signup" aria-label="Quick signup form">
+                <label for="heroEmail" class="sr-only">Work email address</label>
+                <input
+                  id="heroEmail"
+                  type="email"
+                  name="hero_email"
+                  placeholder="Enter your work email"
+                  autocomplete="email"
+                  class="flex-1 px-4 py-3 rounded-lg border border-slate-300 text-slate-900 placeholder:text-slate-400 focus:border-brand-500 text-sm bg-white"
+                />
+                <a href="#signup" class="btn-primary text-sm py-3 px-5" data-cta="hero-primary">Start free trial →</a>
+              </form>
+
+              <!-- Trust indicators -->
+              <div class="flex flex-wrap gap-x-5 gap-y-1.5">
+                <span class="trust-badge">
+                  <svg class="w-4 h-4 text-emerald-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  No credit card required
+                </span>
+                <span class="trust-badge">
+                  <svg class="w-4 h-4 text-emerald-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  14-day free trial
+                </span>
+                <span class="trust-badge">
+                  <svg class="w-4 h-4 text-emerald-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Cancel anytime
+                </span>
+              </div>
+            </div>
+
+            <!-- Right: product screenshot -->
+            <div class="reveal relative">
+              <div class="rounded-2xl overflow-hidden shadow-2xl ring-1 ring-slate-200 bg-white">
+                <img
+                  src="assets/images/product-screenshot.svg"
+                  alt="LeadFlow CRM dashboard showing KPI metrics, a deal pipeline chart, and the kanban sales pipeline view"
+                  loading="eager"
+                  width="1200"
+                  height="740"
+                />
+              </div>
+              <!-- Floating badge -->
+              <div class="absolute -bottom-4 -left-4 hidden sm:flex items-center gap-2.5 bg-white rounded-xl px-3.5 py-2.5 shadow-lg border border-slate-100">
+                <span class="text-2xl" aria-hidden="true">🏆</span>
+                <div>
+                  <p class="text-xs font-semibold text-slate-800">4.8 / 5 rating</p>
+                  <p class="text-xs text-slate-500">Based on 312 reviews</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- 4. TRUSTED BY                                              -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section id="trust" class="bg-white py-12 border-t border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-center text-sm font-medium text-slate-500 mb-7 uppercase tracking-widest">Trusted by 2,000+ sales teams at companies like</p>
+          <div class="flex flex-wrap items-center justify-center gap-x-12 gap-y-5" aria-label="Company logos placeholder">
+            <span class="text-2xl font-black text-slate-300 tracking-tight">NovaTech</span>
+            <span class="text-xl font-bold   text-slate-300 italic">Clarion</span>
+            <span class="text-lg  font-black text-slate-300 uppercase tracking-widest">STACKABLE</span>
+            <span class="text-2xl font-bold   text-slate-300">Meridian</span>
+            <span class="text-xl  font-black text-slate-300 lowercase">brightloop</span>
+            <span class="text-base font-bold  text-slate-300 uppercase tracking-[0.2em]">OPENVINE</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- 5. FEATURES                                                -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section id="features" class="bg-slate-50 py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+            <p class="text-brand-600 font-semibold text-sm uppercase tracking-wider mb-2">Everything your team needs</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">Built for how modern sales teams actually work</h2>
+            <p class="text-slate-600 text-lg">Six tightly integrated tools that eliminate busywork and keep your pipeline moving forward.</p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Feature 1 -->
+            <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-md transition-shadow reveal">
+              <div class="icon-wrap mb-4" aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="5" height="18" rx="1"/><rect x="10" y="3" width="5" height="13" rx="1"/><rect x="17" y="3" width="5" height="16" rx="1"/>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 mb-2">Visual Sales Pipeline</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">Drag-and-drop kanban stages with real-time deal health indicators, probability scoring, and instant status updates for your whole team.</p>
+            </article>
+
+            <!-- Feature 2 -->
+            <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-md transition-shadow reveal">
+              <div class="icon-wrap mb-4" aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 mb-2">AI Lead Scoring</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">Stop guessing. Our AI ranks every lead on 0–100 by analysing email engagement, website signals, reply sentiment, and historical win patterns.</p>
+            </article>
+
+            <!-- Feature 3 -->
+            <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-md transition-shadow reveal">
+              <div class="icon-wrap mb-4" aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 17H2a3 3 0 0 0 3-3V9a7 7 0 0 1 14 0v5a3 3 0 0 0 3 3z"/><line x1="12" y1="22" x2="12.01" y2="22"/>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 mb-2">Automated Sequences</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">Write the playbook once. LeadFlow sends personalised follow-ups on schedule, handles replies, and flags hot conversations for your reps.</p>
+            </article>
+
+            <!-- Feature 4 -->
+            <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-md transition-shadow reveal">
+              <div class="icon-wrap mb-4" aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 mb-2">Revenue Forecasting</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">Accurate pipeline projections updated in real time so your team knows the quarter number before the quarter close — no spreadsheets needed.</p>
+            </article>
+
+            <!-- Feature 5 -->
+            <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-md transition-shadow reveal">
+              <div class="icon-wrap mb-4" aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 mb-2">Team Collaboration</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">Notes, tasks, and @mentions attached directly to contacts and deals. Your whole team stays aligned — without extra Slack threads or meetings.</p>
+            </article>
+
+            <!-- Feature 6 -->
+            <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-md transition-shadow reveal">
+              <div class="icon-wrap mb-4" aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 mb-2">One-click Reporting</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">Pipeline health, close rates, rep performance, and activity trends — delivered to your inbox every Monday or pulled on demand in seconds.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- 6. HOW IT WORKS                                            -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section id="how-it-works" class="bg-white py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+            <p class="text-brand-600 font-semibold text-sm uppercase tracking-wider mb-2">Simple to get started</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">Up and running in under 30 minutes</h2>
+            <p class="text-slate-600 text-lg">No six-month implementation. No consultant required. Just import, build, and close.</p>
+          </div>
+
+          <div class="flex flex-col md:flex-row items-start md:items-center gap-0 md:gap-0">
+            <!-- Step 1 -->
+            <div class="flex-1 reveal text-center px-6">
+              <div class="w-14 h-14 rounded-2xl bg-indigo-600 text-white font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-indigo-200">1</div>
+              <h3 class="text-xl font-bold text-slate-900 mb-3">Import in minutes</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">Connect Gmail, Outlook, or Salesforce with one click. Upload a CSV. Your contacts, deals, and history sync automatically — clean and deduped.</p>
+            </div>
+            <div class="step-connector" aria-hidden="true"></div>
+
+            <!-- Step 2 -->
+            <div class="flex-1 reveal text-center px-6">
+              <div class="w-14 h-14 rounded-2xl bg-indigo-600 text-white font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-indigo-200">2</div>
+              <h3 class="text-xl font-bold text-slate-900 mb-3">Build your pipeline</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">Create stages that match how your team actually sells. Drag deals forward, set deal values, and assign owners — your way, not ours.</p>
+            </div>
+            <div class="step-connector" aria-hidden="true"></div>
+
+            <!-- Step 3 -->
+            <div class="flex-1 reveal text-center px-6">
+              <div class="w-14 h-14 rounded-2xl bg-indigo-600 text-white font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-indigo-200">3</div>
+              <h3 class="text-xl font-bold text-slate-900 mb-3">Close and grow</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">AI scoring surfaces your best opportunities. Automated sequences keep cold deals warm. Forecasting tells you exactly where the quarter stands.</p>
+            </div>
+          </div>
+
+          <div class="text-center mt-12 reveal">
+            <a href="#signup" class="btn-primary inline-block" data-cta="how-it-works-cta">Start your free trial →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- 7. BENEFITS / RESULTS METRICS                             -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section id="results" class="bg-slate-900 py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+            <p class="text-brand-400 font-semibold text-sm uppercase tracking-wider mb-2">Proven impact</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">What LeadFlow users see in their first 90 days</h2>
+            <p class="text-slate-400 text-lg">Averages across 2,000+ active teams using LeadFlow for at least 90 days.</p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="reveal text-center">
+              <p class="text-5xl font-extrabold text-white mb-2">47%</p>
+              <p class="text-brand-400 font-semibold mb-1">Higher close rate</p>
+              <p class="text-slate-500 text-sm">Average increase in deals won per quarter.</p>
+            </div>
+            <div class="reveal text-center">
+              <p class="text-5xl font-extrabold text-white mb-2">3.2×</p>
+              <p class="text-brand-400 font-semibold mb-1">Pipeline growth</p>
+              <p class="text-slate-500 text-sm">Median pipeline expansion within 90 days.</p>
+            </div>
+            <div class="reveal text-center">
+              <p class="text-5xl font-extrabold text-white mb-2">62%</p>
+              <p class="text-brand-400 font-semibold mb-1">Less manual entry</p>
+              <p class="text-slate-500 text-sm">Reduction in time spent logging activities.</p>
+            </div>
+            <div class="reveal text-center">
+              <p class="text-5xl font-extrabold text-white mb-2">$28K</p>
+              <p class="text-brand-400 font-semibold mb-1">Revenue per rep</p>
+              <p class="text-slate-500 text-sm">Average incremental ARR lift per rep annually.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- 8. TESTIMONIALS                                            -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section id="testimonials" class="bg-slate-50 py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+            <p class="text-brand-600 font-semibold text-sm uppercase tracking-wider mb-2">Real customers, real results</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">Sales leaders who made the switch</h2>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6">
+            <blockquote class="bg-white rounded-2xl p-7 border border-slate-100 shadow-sm flex flex-col reveal">
+              <div class="flex text-yellow-400 mb-4" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="text-slate-700 leading-relaxed flex-1 mb-6">"We closed 40% more deals in our first quarter with LeadFlow. The pipeline visibility alone changed how our entire team operates. It's the first CRM we've actually stuck with."</p>
+              <footer class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-indigo-100 flex items-center justify-center text-brand-600 font-bold text-sm shrink-0" aria-hidden="true">MW</div>
+                <div>
+                  <cite class="not-italic font-semibold text-slate-900 text-sm">Marcus Webb</cite>
+                  <p class="text-slate-500 text-xs">VP of Sales, NovaTech</p>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="bg-white rounded-2xl p-7 border border-slate-100 shadow-sm flex flex-col reveal">
+              <div class="flex text-yellow-400 mb-4" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="text-slate-700 leading-relaxed flex-1 mb-6">"I've evaluated every CRM on the market over the past six years. LeadFlow is the first one my reps use every single day — without being told to. That alone is worth the price."</p>
+              <footer class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-violet-100 flex items-center justify-center text-violet-600 font-bold text-sm shrink-0" aria-hidden="true">PS</div>
+                <div>
+                  <cite class="not-italic font-semibold text-slate-900 text-sm">Priya Srinivasan</cite>
+                  <p class="text-slate-500 text-xs">Head of Revenue, Stackable</p>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="bg-white rounded-2xl p-7 border border-slate-100 shadow-sm flex flex-col reveal">
+              <div class="flex text-yellow-400 mb-4" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="text-slate-700 leading-relaxed flex-1 mb-6">"The AI scoring removed all the guesswork. We know exactly which deals to focus on and which ones need attention. Our team's close rate has been our best ever three quarters running."</p>
+              <footer class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold text-sm shrink-0" aria-hidden="true">JC</div>
+                <div>
+                  <cite class="not-italic font-semibold text-slate-900 text-sm">Jordan Castillo</cite>
+                  <p class="text-slate-500 text-xs">Sales Director, Meridian</p>
+                </div>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- 9. PRICING                                                 -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section id="pricing" class="bg-white py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+            <p class="text-brand-600 font-semibold text-sm uppercase tracking-wider mb-2">Simple pricing</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">Plans that scale with your team</h2>
+            <p class="text-slate-600 text-lg mb-6">Start free. Upgrade when you're ready. No hidden fees or surprise add-ons.</p>
+
+            <!-- Billing toggle -->
+            <div class="flex items-center justify-center gap-3">
+              <span class="text-sm font-medium text-slate-700">Monthly</span>
+              <button id="billingToggle" class="billing-toggle" aria-label="Toggle between monthly and annual billing" aria-pressed="false"></button>
+              <span class="text-sm font-medium text-slate-700">Annual</span>
+              <span id="annualSavingBadge" class="hidden bg-emerald-100 text-emerald-700 text-xs font-bold px-2 py-1 rounded-full">Save 20%</span>
+            </div>
+          </div>
+
+          <!-- Pricing cards -->
+          <div class="grid lg:grid-cols-3 gap-6 items-center max-w-5xl mx-auto reveal">
+
+            <!-- Starter -->
+            <article class="rounded-2xl border border-slate-200 p-8">
+              <h3 class="text-lg font-bold text-slate-900 mb-1">Starter</h3>
+              <p class="text-slate-500 text-sm mb-5">For small sales teams getting started</p>
+              <div class="mb-6">
+                <span class="price-monthly text-4xl font-extrabold text-slate-900">$49</span>
+                <span class="price-annual hidden text-4xl font-extrabold text-slate-900">$39</span>
+                <span class="text-slate-500 text-sm">/mo per workspace</span>
+              </div>
+              <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Up to 5 users</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>5,000 contacts</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Visual pipeline</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Basic reporting</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Email support</li>
+              </ul>
+              <a href="#signup" class="btn-secondary w-full block text-center" data-plan="starter" data-cta="pricing-starter">Start free trial</a>
+            </article>
+
+            <!-- Growth (featured) -->
+            <article class="pricing-featured rounded-2xl p-8 relative">
+              <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-yellow-400 text-yellow-900 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Most Popular</span>
+              <h3 class="text-lg font-bold text-white mb-1">Growth</h3>
+              <p class="text-indigo-200 text-sm mb-5">For teams scaling their pipeline</p>
+              <div class="mb-6">
+                <span class="price-monthly text-4xl font-extrabold text-white">$99</span>
+                <span class="price-annual hidden text-4xl font-extrabold text-white">$79</span>
+                <span class="text-indigo-200 text-sm">/mo per workspace</span>
+              </div>
+              <ul class="space-y-3 text-sm text-indigo-100 mb-8">
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-yellow-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Up to 15 users</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-yellow-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>25,000 contacts</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-yellow-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>AI lead scoring</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-yellow-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Automated sequences</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-yellow-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Revenue forecasting</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-yellow-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Priority support</li>
+              </ul>
+              <a href="#signup" class="btn-white w-full block text-center" data-plan="growth" data-cta="pricing-growth">Start free trial</a>
+            </article>
+
+            <!-- Enterprise -->
+            <article class="rounded-2xl border border-slate-200 p-8">
+              <h3 class="text-lg font-bold text-slate-900 mb-1">Enterprise</h3>
+              <p class="text-slate-500 text-sm mb-5">For high-volume sales organisations</p>
+              <div class="mb-6">
+                <span class="text-4xl font-extrabold text-slate-900">Custom</span>
+              </div>
+              <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Unlimited users</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Unlimited contacts</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>SSO / SAML</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Dedicated CSM</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Custom integrations &amp; SLA</li>
+              </ul>
+              <a href="#signup" class="btn-secondary w-full block text-center" data-plan="enterprise" data-cta="pricing-enterprise">Contact sales</a>
+            </article>
+          </div>
+
+          <!-- Trust footer under pricing -->
+          <div class="flex flex-wrap justify-center gap-x-8 gap-y-2 mt-10 text-sm text-slate-500">
+            <span class="flex items-center gap-1.5">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              SOC 2 Type II certified
+            </span>
+            <span class="flex items-center gap-1.5">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              GDPR compliant
+            </span>
+            <span class="flex items-center gap-1.5">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Cancel anytime
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- 10. FAQ                                                    -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section id="faq" class="bg-slate-50 py-24">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-12 reveal">
+            <p class="text-brand-600 font-semibold text-sm uppercase tracking-wider mb-2">FAQ</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">Common questions</h2>
+            <p class="text-slate-600">Can't find what you're looking for? <a href="#signup" class="text-brand-600 font-semibold hover:underline">Chat with our team.</a></p>
+          </div>
+
+          <div class="space-y-3 reveal" role="list">
+
+            <!-- FAQ items: each is a <div> with role="listitem" so they're navigable -->
+            <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden" role="listitem">
+              <button class="faq-trigger w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-semibold text-slate-900 text-sm hover:text-brand-600 transition-colors" aria-expanded="false">
+                <span class="faq-question">How long is the free trial and what does it include?</span>
+                <svg class="faq-icon w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-content px-5 text-sm text-slate-600 leading-relaxed">
+                <p class="pb-4">Your free trial is 14 days and includes full access to all Growth plan features — AI scoring, sequences, pipeline management, and reporting — with no usage restrictions.</p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden" role="listitem">
+              <button class="faq-trigger w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-semibold text-slate-900 text-sm hover:text-brand-600 transition-colors" aria-expanded="false">
+                <span class="faq-question">Do I need a credit card to start?</span>
+                <svg class="faq-icon w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-content px-5 text-sm text-slate-600 leading-relaxed">
+                <p class="pb-4">No. Start with just a work email address. We only ask for payment details if you decide to continue after your 14-day trial ends.</p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden" role="listitem">
+              <button class="faq-trigger w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-semibold text-slate-900 text-sm hover:text-brand-600 transition-colors" aria-expanded="false">
+                <span class="faq-question">Can I import data from my existing CRM?</span>
+                <svg class="faq-icon w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-content px-5 text-sm text-slate-600 leading-relaxed">
+                <p class="pb-4">Yes. One-click migration from Salesforce, HubSpot, and Pipedrive. You can also import contacts and deals via a CSV at any time.</p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden" role="listitem">
+              <button class="faq-trigger w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-semibold text-slate-900 text-sm hover:text-brand-600 transition-colors" aria-expanded="false">
+                <span class="faq-question">How does AI lead scoring work?</span>
+                <svg class="faq-icon w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-content px-5 text-sm text-slate-600 leading-relaxed">
+                <p class="pb-4">Our model analyses email engagement, website activity, reply sentiment, meeting acceptance rates, and deal velocity to assign a 0–100 score. The model improves as your team closes more deals.</p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden" role="listitem">
+              <button class="faq-trigger w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-semibold text-slate-900 text-sm hover:text-brand-600 transition-colors" aria-expanded="false">
+                <span class="faq-question">Is LeadFlow GDPR and SOC 2 compliant?</span>
+                <svg class="faq-icon w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-content px-5 text-sm text-slate-600 leading-relaxed">
+                <p class="pb-4">Yes. LeadFlow is SOC 2 Type II certified and fully GDPR compliant. All data is encrypted at rest (AES-256) and in transit (TLS 1.3). We never sell or share your data.</p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden" role="listitem">
+              <button class="faq-trigger w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-semibold text-slate-900 text-sm hover:text-brand-600 transition-colors" aria-expanded="false">
+                <span class="faq-question">Can I cancel anytime?</span>
+                <svg class="faq-icon w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-content px-5 text-sm text-slate-600 leading-relaxed">
+                <p class="pb-4">Absolutely. No contracts, no cancellation fees. Cancel from your account settings at any time and your data remains accessible for 30 days post-cancellation.</p>
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden" role="listitem">
+              <button class="faq-trigger w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-semibold text-slate-900 text-sm hover:text-brand-600 transition-colors" aria-expanded="false">
+                <span class="faq-question">Do you offer onboarding and implementation support?</span>
+                <svg class="faq-icon w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-content px-5 text-sm text-slate-600 leading-relaxed">
+                <p class="pb-4">Every new account receives a 30-minute onboarding call with a product specialist. Growth and Enterprise plans include ongoing strategic check-ins and priority support response times.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- 11. LEAD CAPTURE FORM                                      -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section id="signup" class="bg-indigo-50 py-24">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="bg-white rounded-3xl border border-slate-100 shadow-xl p-8 md:p-12 reveal">
+            <div class="text-center mb-8">
+              <p class="text-brand-600 font-semibold text-sm uppercase tracking-wider mb-2">Start free today</p>
+              <h2 class="text-3xl font-extrabold text-slate-900 mb-2">Start your free 14-day trial</h2>
+              <p class="text-slate-500">No credit card. No commitment. Full Growth-plan access from day one.</p>
+            </div>
+
+            <form id="trialForm" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                <!-- First name -->
+                <div data-field>
+                  <label class="block text-sm font-medium text-slate-700 mb-1.5" for="firstName">First name</label>
+                  <input
+                    class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-500"
+                    id="firstName" name="firstName" type="text" required autocomplete="given-name" placeholder="Sarah"
+                  />
+                  <p class="field-error hidden text-xs text-red-600 mt-1">Please enter your first name.</p>
+                </div>
+
+                <!-- Work email -->
+                <div data-field>
+                  <label class="block text-sm font-medium text-slate-700 mb-1.5" for="workEmail">Work email</label>
+                  <input
+                    class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-500"
+                    id="workEmail" name="workEmail" type="email" required autocomplete="email" placeholder="sarah@company.com"
+                  />
+                  <p class="field-error hidden text-xs text-red-600 mt-1">Please enter a valid work email.</p>
+                </div>
+
+                <!-- Company -->
+                <div data-field>
+                  <label class="block text-sm font-medium text-slate-700 mb-1.5" for="company">Company name</label>
+                  <input
+                    class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-500"
+                    id="company" name="company" type="text" required autocomplete="organization" placeholder="Acme Corp"
+                  />
+                  <p class="field-error hidden text-xs text-red-600 mt-1">Please enter your company name.</p>
+                </div>
+
+                <!-- Team size -->
+                <div data-field>
+                  <label class="block text-sm font-medium text-slate-700 mb-1.5" for="teamSize">Sales team size</label>
+                  <select
+                    class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-brand-500 bg-white"
+                    id="teamSize" name="teamSize" required
+                  >
+                    <option value="">Select team size</option>
+                    <option value="1-5">1 – 5 reps</option>
+                    <option value="6-15">6 – 15 reps</option>
+                    <option value="16-50">16 – 50 reps</option>
+                    <option value="51-200">51 – 200 reps</option>
+                    <option value="200+">200+ reps</option>
+                  </select>
+                  <p class="field-error hidden text-xs text-red-600 mt-1">Please select your team size.</p>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-primary w-full text-base py-3.5" data-cta="form-submit">
+                Start my free trial →
+              </button>
+              <p id="formMessage" role="alert" aria-live="polite"></p>
+              <p class="text-center text-xs text-slate-400 mt-4">
+                We protect your data. No spam. Unsubscribe or cancel anytime. <a href="#" class="underline hover:text-slate-600">Privacy policy</a>.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- 12. FINAL CTA                                              -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section id="cta-final" class="bg-gradient-to-r from-indigo-600 to-violet-700 py-24">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">
+            Ready to close more deals this quarter?
+          </h2>
+          <p class="text-indigo-100 text-lg mb-8 max-w-xl mx-auto">
+            Start your 14-day free trial today. Full Growth plan access. No credit card required.
+            Your pipeline will never look the same.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href="#signup" class="btn-white text-base py-3.5 px-7" data-cta="final-cta-primary">Start free trial</a>
+            <a href="#how-it-works" class="btn-ghost-white text-base py-3.5 px-7" data-cta="final-cta-demo">See how it works</a>
+          </div>
+          <p class="text-indigo-200 text-sm mt-6">Trusted by 2,000+ sales teams · 4.8 ★ average rating</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- 13. FOOTER                                                 -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <footer class="bg-slate-900 text-slate-400 pt-16 pb-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+          <!-- Brand -->
+          <div class="lg:col-span-1">
+            <a href="#hero" class="flex items-center gap-2 mb-4">
+              <span class="w-7 h-7 rounded-md bg-brand-500 flex items-center justify-center text-white font-extrabold text-xs">L</span>
+              <span class="font-bold text-white">LeadFlow CRM</span>
+            </a>
+            <p class="text-sm leading-relaxed mb-4">The CRM built for modern sales teams who want to close more and admin less.</p>
+            <div class="flex gap-3">
+              <a href="https://x.com" target="_blank" rel="noopener" class="text-slate-500 hover:text-white transition-colors" aria-label="LeadFlow on X (Twitter)">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="text-slate-500 hover:text-white transition-colors" aria-label="LeadFlow on LinkedIn">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Product -->
+          <div>
+            <h3 class="text-white font-semibold text-sm mb-4">Product</h3>
+            <ul class="space-y-2.5 text-sm">
+              <li><a href="#features"     class="hover:text-white transition-colors">Features</a></li>
+              <li><a href="#how-it-works" class="hover:text-white transition-colors">How it works</a></li>
+              <li><a href="#pricing"      class="hover:text-white transition-colors">Pricing</a></li>
+              <li><a href="#"             class="hover:text-white transition-colors">Integrations</a></li>
+              <li><a href="#"             class="hover:text-white transition-colors">Security</a></li>
+            </ul>
+          </div>
+
+          <!-- Company -->
+          <div>
+            <h3 class="text-white font-semibold text-sm mb-4">Company</h3>
+            <ul class="space-y-2.5 text-sm">
+              <li><a href="#" class="hover:text-white transition-colors">About</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Blog</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Press</a></li>
+            </ul>
+          </div>
+
+          <!-- Support -->
+          <div>
+            <h3 class="text-white font-semibold text-sm mb-4">Support</h3>
+            <ul class="space-y-2.5 text-sm">
+              <li><a href="#" class="hover:text-white transition-colors">Help Centre</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Documentation</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">System Status</a></li>
+              <li><a href="#signup" class="hover:text-white transition-colors">Contact us</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Legal bar -->
+        <div class="border-t border-slate-800 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+          <p>© 2026 LeadFlow Inc. All rights reserved.</p>
+          <nav class="flex flex-wrap gap-4" aria-label="Legal">
+            <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+            <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+            <a href="#" class="hover:text-white transition-colors">Cookie Policy</a>
+            <a href="#" class="hover:text-white transition-colors">GDPR</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ─── Mobile sticky CTA (appears after hero scrolls out) ─── -->
+    <div
+      id="stickyMobileCta"
+      class="fixed bottom-0 left-0 right-0 z-40 sm:hidden bg-white border-t border-slate-200 px-4 py-3 shadow-2xl"
+      aria-hidden="true"
+    >
+      <a href="#signup" class="btn-primary w-full block text-center text-sm py-3" data-cta="sticky-mobile-cta">
+        Start free trial →
+      </a>
+    </div>
+
+    <!-- ─── Scripts ──────────────────────────────────────────────── -->
+    <script src="assets/js/analytics.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
